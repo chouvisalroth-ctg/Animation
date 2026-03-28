@@ -11,7 +11,7 @@ import SwiftUI
 struct TestAnimationCurrencyApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AutoMorPhingView()
         }
     }
 }
